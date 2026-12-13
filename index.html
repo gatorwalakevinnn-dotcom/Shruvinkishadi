@@ -11,6 +11,15 @@
 a{color:inherit}.wrap{max-width:900px;margin:auto;padding:0 24px}
 nav{display:flex;justify-content:center;gap:24px;padding:22px 10px;font:11px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;flex-wrap:wrap}
 nav a{text-decoration:none;color:var(--muted)}
+.blessing{text-align:center;max-width:760px;margin:0 auto;padding:34px 24px;border:1px solid var(--line);background:rgba(255,255,255,.28)}
+.invocations{font-style:italic;line-height:1.9;color:var(--wine);font-size:15px}
+.family-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.family-card{border:1px solid var(--line);padding:26px 22px;text-align:center;background:rgba(255,255,255,.22)}
+.family-card h3{font-weight:400;font-size:23px;margin:8px 0 14px;color:var(--wine)}
+.family-card p{font-size:14px;line-height:1.8;margin:5px 0}
+.family-card .family-label{font:10px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.event .description{font-style:italic;color:var(--wine);margin:12px 0;font-size:13px}
+@media(max-width:650px){.family-grid{grid-template-columns:1fr}}
 .hero{min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 20px;position:relative}
 .frame{border:1px solid var(--gold);outline:1px solid var(--line);outline-offset:8px;padding:72px 28px;max-width:720px;width:100%}
 .kicker,.eyebrow{font:11px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
@@ -42,32 +51,51 @@ footer .names{font-size:38px}.small{font:10px Arial,sans-serif;letter-spacing:.1
 </style>
 </head>
 <body>
-<nav><a href="#celebrations">Celebrations</a><a href="#venues">Find us</a><a href="#countdown">Countdown</a></nav>
+<nav><a href="#blessings">Blessings</a><a href="#celebrations">Celebrations</a><a href="#families">Our Families</a><a href="#venues">Find us</a><a href="#countdown">Countdown</a></nav>
 <header class="hero">
  <div class="frame">
-  <div class="kicker">Together with our families</div>
+  <div class="kicker">II Shree Ganeshaya Namah II</div>
+  <p class="invocations">II Shree Modheshwari Mata Prasannostu II</p>
   <h1>Kevin <span class="amp">&</span><br>Shrutkirti</h1>
   <div class="rule"></div>
-  <div class="tagline">Joyfully invite you to celebrate<br>the beginning of our forever.</div>
+  <div class="tagline">With the divine blessings of our Aaradhya Uma-Maheshwara, Lakshmi-Narayana,<br>Kuldevi Modheshwari Mataji, and the grace of the Almighty,<br>we joyfully invite you to celebrate our wedding.</div>
   <div class="hero-date">January — February · 2027</div>
  </div>
 </header>
 <main class="wrap">
+<section id="blessings">
+ <div class="eyebrow" style="text-align:center">With folded hands and grateful hearts</div><h2>Divine Blessings</h2>
+ <div class="blessing">
+  <p class="invocations">II Shree Ganeshaya Namah II<br>II Shree Modheshwari Mata Prasannostu II<br>II Jay Vaidraj Dada II<br>II Jay Vighneshwar Dada II<br>II Jay Mahakal II<br>II Jay Ranchod II</p>
+  <div class="rule"></div>
+  <p class="intro" style="margin-bottom:0">With the divine blessings of our Aaradhya Uma-Maheshwara, Lakshmi-Narayana, Kuldevi Modheshwari Mataji, and the grace of the Almighty, we seek the blessings of our elders and the good wishes of our family and friends.</p>
+ </div>
+</section>
 <section id="celebrations">
  <div class="eyebrow" style="text-align:center">Save the dates</div>
  <h2>Our Celebrations</h2>
- <p class="intro">Six gatherings, two cities, and a lifetime of memories waiting to be made.</p>
+ <p class="intro">A joyful coming together of two families across Surat and Nagpur, with every occasion held close to our hearts.</p>
  <div class="events">
-  <article class="event"><div class="date">Wednesday · 27 January 2027</div><h3>Mehendi & Sangeet</h3><p class="place">5:00 PM onwards</p><p>Raghuvir Bungalows</p><p>Surat, Gujarat</p><a class="maplink" href="https://maps.app.goo.gl/K8HoMSfsbEuGFrKU7?g_st=ac" target="_blank" rel="noopener">View location ↗</a></article>
-  <article class="event"><div class="date">Thursday · 28 January 2027</div><h3>Pithi / Haldi</h3><p class="place">8:30 AM onwards</p><p>Raghuvir Bungalows · Surat, Gujarat</p><a class="maplink" href="https://maps.app.goo.gl/K8HoMSfsbEuGFrKU7?g_st=ac" target="_blank" rel="noopener">View location ↗</a></article>
-  <article class="event"><div class="date">Thursday · 28 January 2027</div><h3>Grah Shanti</h3><p class="place">5:00 PM onwards</p><p>Raghuvir Bungalows · Surat, Gujarat</p><a class="maplink" href="https://maps.app.goo.gl/K8HoMSfsbEuGFrKU7?g_st=ac" target="_blank" rel="noopener">View location ↗</a></article>
+  <article class="event"><div class="date">Wednesday · 27 January 2027</div><h3>Rang and Raag</h3><p class="description">As the colours of mehendi meet the rhythm of music, let’s come together for an evening filled with love, laughter, and a whole lot of dancing! Join us as we celebrate Kevin’s Mehendi and Sangeet.</p><p class="place">5:00 PM onwards</p><p>Raghuvir Bungalows</p><p>Surat, Gujarat</p><a class="maplink" href="https://maps.app.goo.gl/K8HoMSfsbEuGFrKU7?g_st=ac" target="_blank" rel="noopener">View location ↗</a></article>
+  <article class="event"><div class="date">Thursday · 28 January 2027</div><h3>Petals and Pithi</h3><p class="description">A splash of haldi, a shower of phool, sunshine all around, and a whole lot of masti! Join us for a beautiful morning as we celebrate Kevin’s Haldi ceremony.</p><p class="place">8:30 AM onwards</p><p>Raghuvir Bungalows · Surat, Gujarat</p><a class="maplink" href="https://maps.app.goo.gl/K8HoMSfsbEuGFrKU7?g_st=ac" target="_blank" rel="noopener">View location ↗</a></article>
+  <article class="event"><div class="date">Thursday · 28 January 2027</div><h3>Grah Shanti</h3><p class="description">You are cordially invited to celebrate Kevin’s Grahshatak ceremony and bless the couple on this auspicious occasion.</p><p class="place">5:00 PM onwards</p><p>Raghuvir Bungalows · Surat, Gujarat</p><a class="maplink" href="https://maps.app.goo.gl/K8HoMSfsbEuGFrKU7?g_st=ac" target="_blank" rel="noopener">View location ↗</a></article>
   <article class="event"><div class="date">Saturday · 30 January 2027</div><h3>Engagement</h3><p class="place">7:30 PM onwards</p><p class="place">Naivedhyam Northstar</p><p>Nagpur, Maharashtra</p><a class="maplink" href="https://maps.app.goo.gl/zVa1DSMU52uyjMzHA?g_st=ac" target="_blank" rel="noopener">View location ↗</a></article>
   <article class="event"><div class="date">Sunday · 31 January 2027</div><h3>Baarat</h3><p class="place">8:00 AM onwards</p><p>Naivedhyam Northstar</p><p>Nagpur, Maharashtra</p><a class="maplink" href="https://maps.app.goo.gl/zVa1DSMU52uyjMzHA?g_st=ac" target="_blank" rel="noopener">View location ↗</a></article>
-  <article class="event"><div class="date">Sunday · 31 January 2027</div><h3>Wedding Ceremony</h3><p class="place">11:00 AM</p><p>Naivedhyam Northstar</p><p>Nagpur, Maharashtra</p><a class="maplink" href="https://maps.app.goo.gl/zVa1DSMU52uyjMzHA?g_st=ac" target="_blank" rel="noopener">View location ↗</a></article>
+  <article class="event"><div class="date">Sunday · 31 January 2027</div><h3>Wedding Ceremony</h3><p class="description">As Kevin and Shrutkirti embark on this beautiful journey of love, commitment, and togetherness, we seek your blessings for their happy and prosperous married life.</p><p class="place">11:00 AM</p><p>Naivedhyam Northstar</p><p>Nagpur, Maharashtra</p><a class="maplink" href="https://maps.app.goo.gl/zVa1DSMU52uyjMzHA?g_st=ac" target="_blank" rel="noopener">View location ↗</a></article>
   <article class="event"><div class="date">Sunday · 31 January 2027</div><h3>Reception I</h3><p class="place">7:30 PM onwards</p><p class="place">Naivedhyam Northstar</p><p>Nagpur, Maharashtra</p><a class="maplink" href="https://maps.app.goo.gl/zVa1DSMU52uyjMzHA?g_st=ac" target="_blank" rel="noopener">View location ↗</a></article>
   <article class="event"><div class="date">Sunday · 7 February 2027</div><h3>Reception</h3><p class="place">7:30 PM onwards</p><p>Apple Farm Party Plot</p><p>Surat, Gujarat</p><a class="maplink" href="https://maps.app.goo.gl/RsvnnceX44zTQ8hDA?g_st=ac" target="_blank" rel="noopener">View location ↗</a></article>
  </div>
  <p class="note" style="text-align:center;margin-top:22px">We look forward to celebrating these special moments with you.</p>
+</section>
+<section id="families">
+ <div class="eyebrow" style="text-align:center">The families who make this day special</div><h2>With Our Families</h2>
+ <p class="intro">With the blessings of our elders and the love of our family, we invite you to share in our happiness.</p>
+ <div class="family-grid">
+  <article class="family-card"><div class="family-label">Groom</div><h3>Ar. Kevin</h3><p><em>Son of</em><br>Mrs. Bhumika &amp; Mr. Amish Bipinchandra Gatorwala</p><p><em>Grandparents</em><br>Smt. Kantaben &amp; Shri Bipinchandra Chimanlal Gatorwala</p><p>Late Smt. Sumanben &amp; Shree Chimanlal Mohanlal Gatorwala Family</p></article>
+  <article class="family-card"><div class="family-label">Bride</div><h3>Ar. Shrutkirti</h3><p><em>Daughter of</em><br>Mrs. Archana &amp; Mr. Sanjay Kisanji Bhelkar</p></article>
+  <article class="family-card"><div class="family-label">Family</div><h3>With Love</h3><p>Mrs. Neha &amp; Mr. Divyesh Bipinchandra Gatorwala</p><p>Mrs. Nimisha &amp; Mr. Minesh Arvindlal Ghayel</p><p>Hrishik · Shreya · Kashish · Yash · Aayushi · Kevish</p></article>
+  <article class="family-card"><div class="family-label">With Best Compliments From</div><h3>Our Family &amp; Well-wishers</h3><p>K.K. Enterprise</p><p>Chimanlal &amp; Sons</p><p>Laxmipati Textiles</p></article>
+ </div>
 </section>
 <section id="venues">
  <div class="eyebrow" style="text-align:center">Plan your visit</div><h2>Find Your Way</h2>
@@ -83,7 +111,7 @@ footer .names{font-size:38px}.small{font:10px Arial,sans-serif;letter-spacing:.1
  <div class="countdown" id="timer">31 January 2027</div>
 </section>
 </main>
-<footer><div class="small">With love & gratitude</div><div class="names">Kevin <span class="amp">&</span> Shrutkirti</div><div class="rule"></div><div class="small">We look forward to celebrating with you</div></footer>
+<footer><div class="small">With the blessings of our elders</div><div class="names">Kevin <span class="amp">&</span> Shrutkirti</div><div class="rule"></div><div class="small">We look forward to celebrating with you</div></footer>
 <script>
 const target=new Date('2027-01-31T00:00:00+05:30').getTime();
 function tick(){const d=target-Date.now();if(d<=0){document.getElementById('timer').textContent='The celebrations have begun';return}
